@@ -1,0 +1,17 @@
+# FastAPI - Modern web framework for building APIs with Python
+fastapi==0.104.1
+
+# Uvicorn - ASGI server for running FastAPI applications
+uvicorn==0.24.0
+
+# Pydantic - Data validation using Python type annotations
+pydantic==2.5.0
+
+# SQLAlchemy - SQL toolkit and Object-Relational Mapping (ORM) library
+sqlalchemy==2.0.23
+
+# SQLite database driver (built-in with Python, but good to specify)
+# No need to install separately as it's included with Python
+
+# Python-multipart - For handling form data in FastAPI
+python-multipart==0.0.6
